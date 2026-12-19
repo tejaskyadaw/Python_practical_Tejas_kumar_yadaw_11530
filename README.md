@@ -1,7 +1,7 @@
 # Python Practical Assignment
 
-**Name:** Udit Narayan Mohanty  
-**Roll Number:** RU-25-11547
+**Name:** Tejas Kumar Yadaw  
+**Roll Number:** RU-25-11530
 
 ## Questions attempted
 
